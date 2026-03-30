@@ -162,6 +162,34 @@ export const portfolioData = {
             }
         },
         {
+            title: "AI Financial Assistant & Expense Tracker (Premium Edition)",
+            description: "An AI-powered financial management platform that combines real-time expense tracking with a context-aware LLM assistant to deliver personalized financial insights and smart budgeting guidance.",
+            tech: [
+                "Next.js 14",
+                "TypeScript",
+                "Firebase",
+                "Firestore",
+                "Groq API",
+                "Llama3-70B",
+                "Tailwind CSS",
+                "Framer Motion",
+                "Recharts"
+            ],
+            features: [
+                "Context-aware AI assistant that analyzes user expense data and provides personalized financial insights",
+                "Voice and manual expense tracking with structured data extraction",
+                "Advanced temporal filtering (Day, Week, Month, Year, Total) with high-performance UI updates",
+                "Real-time AI insights using Groq LLM with low-latency responses",
+                "Interactive dashboards with category-wise and time-based visualizations",
+                "Secure user authentication and per-user data isolation using Firebase",
+                "Premium glassmorphism UI with smooth animations and modern fintech design system"
+            ],
+            links: {
+                live: "https://ai-expensive-tracker-9xj1.vercel.app/",
+                github: "https://github.com/TheSanjayCommit/AI-Expensive-Tracker"
+            }
+        },
+        {
             title: "MongoDB for Beginners (Open Source)",
             description: "A comprehensive, beginner-friendly guide to mastering MongoDB, featuring simplified concepts, practical examples, and personal engineering insights.",
             tech: ["MongoDB", "Documentation", "Open Source", "Education"],

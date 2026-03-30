@@ -60,14 +60,17 @@ export default function Navbar() {
                         </Link>
                     ))}
                     <ThemeToggle />
+
                     <a
-                        href="/resume.pdf"
+                        href="https://drive.google.com/uc?export=download&id=1w01VzvDdBUE8SjvPkFrDs-g-YrbL2mDq"
                         target="_blank"
                         rel="noopener noreferrer"
-                        className="rounded-full bg-black/5 dark:bg-white/10 px-5 py-2 text-sm font-medium text-black dark:text-white transition hover:bg-black/10 dark:hover:bg-white/20 border border-black/10 dark:border-white/10"
+                        className="rounded-full bg-green-600 px-6 py-2 text-sm font-medium text-white hover:bg-green-700 transition"
+                        onClick={() => setIsOpen(false)}
                     >
-                        Resume
+                        Download Resume
                     </a>
+
                 </div>
 
                 {/* Mobile Toggle & Theme */}
@@ -102,15 +105,17 @@ export default function Navbar() {
                                     {link.name}
                                 </Link>
                             ))}
+
                             <a
-                                href="/resume.pdf"
+                                href="https://drive.google.com/uc?export=download&id=1w01VzvDdBUE8SjvPkFrDs-g-YrbL2mDq"
                                 target="_blank"
                                 rel="noopener noreferrer"
-                                className="rounded-full bg-blue-600 px-6 py-2 text-sm font-medium text-white hover:bg-blue-700"
+                                className="rounded-full bg-green-600 px-6 py-2 text-sm font-medium text-white hover:bg-green-700 transition"
                                 onClick={() => setIsOpen(false)}
                             >
-                                Resume
+                                Download Resume
                             </a>
+
                         </div>
                     </motion.div>
                 )}
